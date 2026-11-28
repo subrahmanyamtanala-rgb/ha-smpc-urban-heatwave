@@ -1,0 +1,688 @@
+{
+ "figures": {
+  "fig_bldval.pdf": {
+   "w_mm": 190.0,
+   "h_mm": 70.6,
+   "font_types": [
+    "Type0"
+   ],
+   "n_text": 35,
+   "min_pt": 8.5,
+   "median_pt": 8.5,
+   "raster_images": 0,
+   "overlaps": [],
+   "n_overlaps": 0,
+   "script_min_pt": 6.3,
+   "n_script": 2,
+   "min_pt_at_160mm": 7.16,
+   "min_pt_at_190mm": 8.5,
+   "smallest": [
+    "1",
+    "12-state reference",
+    "2",
+    "24",
+    "26",
+    "28"
+   ],
+   "used_in_manuscript": true
+  },
+  "fig_boundary.pdf": {
+   "w_mm": 190.0,
+   "h_mm": 141.1,
+   "font_types": [
+    "Type0"
+   ],
+   "n_text": 57,
+   "min_pt": 8.5,
+   "median_pt": 8.5,
+   "raster_images": 0,
+   "overlaps": [],
+   "n_overlaps": 0,
+   "script_min_pt": 5.95,
+   "n_script": 7,
+   "min_pt_at_160mm": 7.16,
+   "min_pt_at_190mm": 8.5,
+   "smallest": [
+    "0",
+    "1",
+    "10",
+    "1000",
+    "11",
+    "1250"
+   ],
+   "used_in_manuscript": true
+  },
+  "fig_eplus.pdf": {
+   "w_mm": 190.0,
+   "h_mm": 89.6,
+   "font_types": [
+    "Type0"
+   ],
+   "n_text": 39,
+   "min_pt": 8.5,
+   "median_pt": 8.5,
+   "raster_images": 0,
+   "overlaps": [],
+   "n_overlaps": 0,
+   "script_min_pt": 0,
+   "n_script": 0,
+   "min_pt_at_160mm": 7.16,
+   "min_pt_at_190mm": 8.5,
+   "smallest": [
+    "1",
+    "12-state reference",
+    "18",
+    "2",
+    "20",
+    "22"
+   ],
+   "used_in_manuscript": true
+  },
+  "fig_eplus_cl.pdf": {
+   "w_mm": 190.0,
+   "h_mm": 116.7,
+   "font_types": [
+    "Type0"
+   ],
+   "n_text": 28,
+   "min_pt": 8.5,
+   "median_pt": 8.5,
+   "raster_images": 0,
+   "overlaps": [],
+   "n_overlaps": 0,
+   "script_min_pt": 0,
+   "n_script": 0,
+   "min_pt_at_160mm": 7.16,
+   "min_pt_at_190mm": 8.5,
+   "smallest": [
+    "15",
+    "20",
+    "22",
+    "24",
+    "25",
+    "26"
+   ],
+   "used_in_manuscript": true
+  },
+  "fig_era5.pdf": {
+   "w_mm": 190.0,
+   "h_mm": 70.6,
+   "font_types": [
+    "Type0"
+   ],
+   "n_text": 39,
+   "min_pt": 8.5,
+   "median_pt": 8.5,
+   "raster_images": 0,
+   "overlaps": [],
+   "n_overlaps": 0,
+   "script_min_pt": 0,
+   "n_script": 0,
+   "min_pt_at_160mm": 7.16,
+   "min_pt_at_190mm": 8.5,
+   "smallest": [
+    "1",
+    "15",
+    "2",
+    "20",
+    "2005",
+    "2008"
+   ],
+   "used_in_manuscript": true
+  },
+  "fig_mc.pdf": {
+   "w_mm": 190.0,
+   "h_mm": 78.7,
+   "font_types": [
+    "Type0"
+   ],
+   "n_text": 38,
+   "min_pt": 8.5,
+   "median_pt": 8.5,
+   "raster_images": 0,
+   "overlaps": [
+    [
+     "RBC",
+     "DMPC-rural"
+    ],
+    [
+     "DMPC",
+     "SMPC-rural"
+    ],
+    [
+     "SMPC-rural",
+     "SMPC-noV2B"
+    ],
+    [
+     "SMPC-noV2B",
+     "SMPC-noCVaR"
+    ],
+    [
+     "SMPC-noCVaR",
+     "HA-SMPC"
+    ],
+    [
+     "RBC",
+     "DMPC-rural"
+    ],
+    [
+     "DMPC",
+     "SMPC-rural"
+    ],
+    [
+     "SMPC-rural",
+     "SMPC-noV2B"
+    ]
+   ],
+   "n_overlaps": 10,
+   "script_min_pt": 0,
+   "n_script": 0,
+   "min_pt_at_160mm": 7.16,
+   "min_pt_at_190mm": 8.5,
+   "smallest": [
+    "0",
+    "10",
+    "1000",
+    "12",
+    "1200",
+    "14"
+   ],
+   "used_in_manuscript": true
+  },
+  "fig_outage.pdf": {
+   "w_mm": 190.0,
+   "h_mm": 70.6,
+   "font_types": [
+    "Type0"
+   ],
+   "n_text": 40,
+   "min_pt": 8.5,
+   "median_pt": 8.5,
+   "raster_images": 0,
+   "overlaps": [
+    [
+     "DMPC",
+     "SMPC-noV2B"
+    ],
+    [
+     "SMPC-noV2B",
+     "HA-SMPC"
+    ],
+    [
+     "DMPC",
+     "SMPC-noV2B"
+    ],
+    [
+     "SMPC-noV2B",
+     "HA-SMPC"
+    ],
+    [
+     "DMPC",
+     "SMPC-noV2B"
+    ],
+    [
+     "SMPC-noV2B",
+     "HA-SMPC"
+    ]
+   ],
+   "n_overlaps": 6,
+   "script_min_pt": 6.3,
+   "n_script": 1,
+   "min_pt_at_160mm": 7.16,
+   "min_pt_at_190mm": 8.5,
+   "smallest": [
+    "0",
+    "1",
+    "2",
+    "27.0",
+    "27.5",
+    "28.0"
+   ],
+   "used_in_manuscript": true
+  },
+  "fig_risk.pdf": {
+   "w_mm": 190.0,
+   "h_mm": 81.4,
+   "font_types": [
+    "Type0"
+   ],
+   "n_text": 52,
+   "min_pt": 8.5,
+   "median_pt": 8.5,
+   "raster_images": 0,
+   "overlaps": [],
+   "n_overlaps": 0,
+   "script_min_pt": 5.95,
+   "n_script": 3,
+   "min_pt_at_160mm": 7.16,
+   "min_pt_at_190mm": 8.5,
+   "smallest": [
+    "0.04",
+    "0.06",
+    "0.08",
+    "0.10",
+    "0.12",
+    "0.14"
+   ],
+   "used_in_manuscript": true
+  },
+  "fig_robust.pdf": {
+   "w_mm": 190.0,
+   "h_mm": 152.0,
+   "font_types": [
+    "Type0"
+   ],
+   "n_text": 40,
+   "min_pt": 8.0,
+   "median_pt": 8.5,
+   "raster_images": 0,
+   "overlaps": [],
+   "n_overlaps": 0,
+   "script_min_pt": 5.95,
+   "n_script": 2,
+   "min_pt_at_160mm": 6.74,
+   "min_pt_at_190mm": 8.0,
+   "smallest": [
+    "both < 0.01 K h"
+   ],
+   "used_in_manuscript": true
+  },
+  "fig_sens.pdf": {
+   "w_mm": 190.0,
+   "h_mm": 62.4,
+   "font_types": [
+    "Type0"
+   ],
+   "n_text": 37,
+   "min_pt": 8.5,
+   "median_pt": 8.5,
+   "raster_images": 0,
+   "overlaps": [],
+   "n_overlaps": 0,
+   "script_min_pt": 0,
+   "n_script": 0,
+   "min_pt_at_160mm": 7.16,
+   "min_pt_at_190mm": 8.5,
+   "smallest": [
+    "0",
+    "1",
+    "100",
+    "1200",
+    "1300",
+    "1400"
+   ],
+   "used_in_manuscript": true
+  },
+  "fig_stress.pdf": {
+   "w_mm": 190.0,
+   "h_mm": 135.7,
+   "font_types": [
+    "Type0"
+   ],
+   "n_text": 45,
+   "min_pt": 8.5,
+   "median_pt": 8.5,
+   "raster_images": 0,
+   "overlaps": [],
+   "n_overlaps": 0,
+   "script_min_pt": 0,
+   "n_script": 0,
+   "min_pt_at_160mm": 7.16,
+   "min_pt_at_190mm": 8.5,
+   "smallest": [
+    "0",
+    "1",
+    "10",
+    "2",
+    "20",
+    "3"
+   ],
+   "used_in_manuscript": true
+  },
+  "fig_traj_outage.pdf": {
+   "w_mm": 190.0,
+   "h_mm": 162.9,
+   "font_types": [
+    "Type0"
+   ],
+   "n_text": 48,
+   "min_pt": 8.5,
+   "median_pt": 8.5,
+   "raster_images": 0,
+   "overlaps": [],
+   "n_overlaps": 0,
+   "script_min_pt": 6.3,
+   "n_script": 1,
+   "min_pt_at_160mm": 7.16,
+   "min_pt_at_190mm": 8.5,
+   "smallest": [
+    "0",
+    "10",
+    "20",
+    "22",
+    "24",
+    "26"
+   ],
+   "used_in_manuscript": true
+  },
+  "fig_uhi.pdf": {
+   "w_mm": 190.0,
+   "h_mm": 70.6,
+   "font_types": [
+    "Type0"
+   ],
+   "n_text": 36,
+   "min_pt": 8.5,
+   "median_pt": 8.5,
+   "raster_images": 0,
+   "overlaps": [],
+   "n_overlaps": 0,
+   "script_min_pt": 6.3,
+   "n_script": 1,
+   "min_pt_at_160mm": 7.16,
+   "min_pt_at_190mm": 8.5,
+   "smallest": [
+    "(DR window)",
+    "0",
+    "0.0",
+    "1",
+    "10",
+    "10.0"
+   ],
+   "used_in_manuscript": true
+  },
+  "graphical_abstract.pdf": {
+   "w_mm": 130.0,
+   "h_mm": 62.0,
+   "font_types": [
+    "Type0"
+   ],
+   "n_text": 48,
+   "min_pt": 7.0,
+   "median_pt": 7.5,
+   "raster_images": 0,
+   "overlaps": [
+    [
+     "HA-",
+     "SMPC"
+    ],
+    [
+     "DMPC +",
+     "0.5 K"
+    ],
+    [
+     "0.5 K",
+     "back-off"
+    ],
+    [
+     "Rule",
+     "3 kWh"
+    ],
+    [
+     "Rule",
+     "7 kWh"
+    ],
+    [
+     "HA-",
+     "SMPC"
+    ]
+   ],
+   "n_overlaps": 6,
+   "script_min_pt": 0,
+   "n_script": 0,
+   "min_pt_at_160mm": 8.62,
+   "min_pt_at_190mm": 10.23,
+   "smallest": [
+    "0.5 K",
+    "1284",
+    "1324",
+    "1346",
+    "2562",
+    "2646"
+   ],
+   "used_in_manuscript": false
+  }
+ },
+ "tables": {
+  "tab:novelty": {
+   "natural_pt": 643.0964,
+   "resized": true,
+   "scale": 0.708,
+   "effective_font_pt": 7.75,
+   "overfull": false,
+   "caption_states_n": false,
+   "issues": []
+  },
+  "tab:params": {
+   "natural_pt": 583.56932,
+   "resized": true,
+   "scale": 0.78,
+   "effective_font_pt": 8.54,
+   "overfull": false,
+   "caption_states_n": false,
+   "issues": [
+    "column 2: mixed decimal places [0, 1, 3]",
+    "column 4: mixed decimal places [0, 1, 2]"
+   ]
+  },
+  "tab:caseA": {
+   "natural_pt": 545.239,
+   "resized": true,
+   "scale": 0.835,
+   "effective_font_pt": 9.14,
+   "overfull": false,
+   "caption_states_n": true,
+   "issues": []
+  },
+  "tab:stats": {
+   "natural_pt": 489.77441,
+   "resized": true,
+   "scale": 0.929,
+   "effective_font_pt": 10.18,
+   "overfull": false,
+   "caption_states_n": true,
+   "issues": [
+    "column 3: mixed decimal places [0, 2]",
+    "column 4: mixed decimal places [0, 2]",
+    "column 5: mixed decimal places [1, 2]"
+   ]
+  },
+  "tab:caseB": {
+   "natural_pt": 540.27078,
+   "resized": true,
+   "scale": 0.843,
+   "effective_font_pt": 9.23,
+   "overfull": false,
+   "caption_states_n": true,
+   "issues": []
+  },
+  "tab:backoff": {
+   "natural_pt": 475.23569,
+   "resized": true,
+   "scale": 0.958,
+   "effective_font_pt": 10.49,
+   "overfull": false,
+   "caption_states_n": true,
+   "issues": []
+  },
+  "tab:stress": {
+   "natural_pt": 535.4457,
+   "resized": true,
+   "scale": 0.85,
+   "effective_font_pt": 9.31,
+   "overfull": false,
+   "caption_states_n": true,
+   "issues": []
+  },
+  "tab:stress_stats": {
+   "natural_pt": 598.9392,
+   "resized": true,
+   "scale": 0.76,
+   "effective_font_pt": 8.32,
+   "overfull": false,
+   "caption_states_n": true,
+   "issues": []
+  },
+  "tab:eplus_cl": {
+   "natural_pt": 559.55496,
+   "resized": true,
+   "scale": 0.814,
+   "effective_font_pt": 8.91,
+   "overfull": false,
+   "caption_states_n": true,
+   "issues": []
+  },
+  "tab:eplus_stats": {
+   "natural_pt": 460.57437,
+   "resized": true,
+   "scale": 0.988,
+   "effective_font_pt": 10.82,
+   "overfull": false,
+   "caption_states_n": true,
+   "issues": [
+    "1 rows with a different number of cells",
+    "column 3: mixed decimal places [0, 2]",
+    "column 4: mixed decimal places [0, 2]",
+    "column 5: mixed decimal places [0, 2]"
+   ]
+  },
+  "tab:ucsrc": {
+   "natural_pt": 543.29854,
+   "resized": true,
+   "scale": 0.838,
+   "effective_font_pt": 9.18,
+   "overfull": false,
+   "caption_states_n": false,
+   "issues": [
+    "column 2: mixed decimal places [1, 2]",
+    "column 4: mixed decimal places [0, 1]"
+   ]
+  },
+  "tab:bldval": {
+   "natural_pt": 426.97758,
+   "resized": true,
+   "scale": 1.0,
+   "effective_font_pt": 10.95,
+   "overfull": false,
+   "caption_states_n": true,
+   "issues": []
+  },
+  "tab:eplus": {
+   "natural_pt": 483.11226,
+   "resized": true,
+   "scale": 0.942,
+   "effective_font_pt": 10.32,
+   "overfull": false,
+   "caption_states_n": true,
+   "issues": []
+  },
+  "tab:copval": {
+   "natural_pt": 475.66109,
+   "resized": true,
+   "scale": 0.957,
+   "effective_font_pt": 10.48,
+   "overfull": false,
+   "caption_states_n": false,
+   "issues": []
+  },
+  "tab:era5": {
+   "natural_pt": 397.91722,
+   "resized": false,
+   "scale": 1.0,
+   "effective_font_pt": 10.95,
+   "overfull": false,
+   "caption_states_n": false,
+   "issues": []
+  },
+  "tab:uhimag": {
+   "natural_pt": 237.3282,
+   "resized": true,
+   "scale": 1.0,
+   "effective_font_pt": 10.95,
+   "overfull": false,
+   "caption_states_n": true,
+   "issues": []
+  },
+  "tab:risk": {
+   "natural_pt": 557.46584,
+   "resized": true,
+   "scale": 0.817,
+   "effective_font_pt": 8.94,
+   "overfull": false,
+   "caption_states_n": true,
+   "issues": []
+  },
+  "tab:robust2": {
+   "natural_pt": 525.0607,
+   "resized": true,
+   "scale": 0.867,
+   "effective_font_pt": 9.49,
+   "overfull": false,
+   "caption_states_n": true,
+   "issues": []
+  },
+  "tab:robust": {
+   "natural_pt": 525.0607,
+   "resized": true,
+   "scale": 0.867,
+   "effective_font_pt": 9.49,
+   "overfull": false,
+   "caption_states_n": true,
+   "issues": []
+  },
+  "tab:struct": {
+   "natural_pt": 401.1748,
+   "resized": true,
+   "scale": 1.0,
+   "effective_font_pt": 10.95,
+   "overfull": false,
+   "caption_states_n": true,
+   "issues": []
+  },
+  "tab:stress_design": {
+   "natural_pt": 473.47101,
+   "resized": true,
+   "scale": 0.961,
+   "effective_font_pt": 10.53,
+   "overfull": false,
+   "caption_states_n": true,
+   "issues": [
+    "1 rows with a different number of cells"
+   ]
+  },
+  "tab:stress_night": {
+   "natural_pt": 471.73645,
+   "resized": true,
+   "scale": 0.965,
+   "effective_font_pt": 10.57,
+   "overfull": false,
+   "caption_states_n": true,
+   "issues": []
+  },
+  "tab:timing": {
+   "natural_pt": 530.54813,
+   "resized": true,
+   "scale": 0.858,
+   "effective_font_pt": 9.4,
+   "overfull": false,
+   "caption_states_n": true,
+   "issues": []
+  },
+  "tab:audit": {
+   "natural_pt": 512.66043,
+   "resized": true,
+   "scale": 0.888,
+   "effective_font_pt": 9.72,
+   "overfull": false,
+   "caption_states_n": false,
+   "issues": [
+    "column 3: mixed decimal places [0, 1]"
+   ]
+  }
+ },
+ "xref": {
+  "uncited": [],
+  "fig_order_ok": true,
+  "tab_order_ok": true
+ }
+}

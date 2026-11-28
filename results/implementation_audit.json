@@ -1,0 +1,282 @@
+[
+ {
+  "name": "w(02:00) = 1",
+  "eq": "Eq. (3)",
+  "value": 0.0,
+  "tol": 1e-12,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "w = 0 for 12:00-16:00",
+  "eq": "Eq. (3)",
+  "value": 0.0,
+  "tol": 1e-12,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "0 <= w <= 1 over the day (max violation)",
+  "eq": "Eq. (3)",
+  "value": 0.0,
+  "tol": 1e-12,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "Night increment for a 44.5 C daily maximum = 1.39 x 2.5 K",
+  "eq": "Eq. (2)",
+  "value": 8.881784197001252e-16,
+  "tol": 1e-09,
+  "ok": true,
+  "note": "value 3.475 K"
+ },
+ {
+  "name": "Code weight equals (1+cos(pi min(delta/10,1)))/2 at all half-hours",
+  "eq": "Eq. (3)",
+  "value": 5.053215498074303e-16,
+  "tol": 1e-12,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "COP(35 C) = COP_ref",
+  "eq": "Eq. (9)",
+  "value": 0.0,
+  "tol": 1e-12,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "COP(48 C) = 3.6(1-0.022*13)",
+  "eq": "Eq. (9)",
+  "value": 0.0,
+  "tol": 1e-12,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "Q_max(48 C) = 10.5(1-0.011*13)",
+  "eq": "Eq. (9)",
+  "value": 0.0,
+  "tol": 1e-12,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "PV power formula",
+  "eq": "Eq. (10)",
+  "value": 0.0,
+  "tol": 1e-12,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "ZOH step equals ODE integration of Eqs. (6)-(7)",
+  "eq": "Eq. (8)",
+  "value": 3.1391778065881226e-11,
+  "tol": 1e-08,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "First-stage set-points equal across all scenarios",
+  "eq": "Sec. 3.2",
+  "value": 0.0,
+  "tol": 1e-07,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "All scenarios start from the measured/estimated state",
+  "eq": "Sec. 3.2",
+  "value": 0.0,
+  "tol": 1e-07,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "Battery energy recursion",
+  "eq": "Eq. (11)",
+  "value": 8.881784197001252e-16,
+  "tol": 1e-06,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "Battery energy within [1.0, 9.5] kWh",
+  "eq": "Eq. (11)",
+  "value": 0.0,
+  "tol": 1e-06,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "EV energy recursion incl. trip deduction",
+  "eq": "Eq. (12)",
+  "value": 1.7763568394002505e-15,
+  "tol": 1e-06,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "EV charge/discharge zero when EV is away",
+  "eq": "Eq. (12)",
+  "value": 0.0,
+  "tol": 1e-07,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "EV requirement with slack satisfied",
+  "eq": "Sec. 3.2",
+  "value": 0.0,
+  "tol": 1e-06,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "Power balance in every scenario and step",
+  "eq": "Eq. (13)",
+  "value": 8.881784197001252e-16,
+  "tol": 1e-06,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "Grid exchange zero in scenario outage steps",
+  "eq": "Eq. (13)",
+  "value": 0.0,
+  "tol": 1e-07,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "Cooling within temperature-dependent capacity",
+  "eq": "Eq. (9)",
+  "value": 0.0,
+  "tol": 1e-06,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "Envelope dynamics in every scenario",
+  "eq": "Eq. (8)",
+  "value": 7.105427357601002e-15,
+  "tol": 1e-06,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "CVaR (Rockafellar-Uryasev) equals mean of worst (1-alpha) fraction",
+  "eq": "Eq. (16)",
+  "value": 0.0,
+  "tol": 1e-05,
+  "ok": true,
+  "note": "CVaR = 0.00 INR"
+ },
+ {
+  "name": "CVaR identity at a stressed state (non-zero risk in all scenarios)",
+  "eq": "Eq. (16)",
+  "value": 0.0,
+  "tol": 0.0001,
+  "ok": true,
+  "note": "CVaR = 4198.6 INR, mean risk = 1413.7 INR, min 393.0"
+ },
+ {
+  "name": "First-stage set-points equal across scenarios (stressed state)",
+  "eq": "Sec. 3.2",
+  "value": 0.0,
+  "tol": 1e-07,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "Closed-loop power balance (all stored trajectories)",
+  "eq": "Eq. (13)",
+  "value": 4.440892098500626e-16,
+  "tol": 1e-09,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "Closed-loop battery energy within bounds",
+  "eq": "Eq. (11)",
+  "value": 0.0,
+  "tol": 1e-09,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "Closed-loop battery energy update",
+  "eq": "Eq. (11)",
+  "value": 8.881784197001252e-16,
+  "tol": 1e-09,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "Closed-loop EV power zero when away",
+  "eq": "Eq. (12)",
+  "value": 0.0,
+  "tol": 1e-12,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "V2B never discharges the EV below the mobility reserve",
+  "eq": "Sec. 2.4",
+  "value": 0.0,
+  "tol": 1e-09,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "Islanded dispatch: balance and limits, 20000 random states x 2 orders",
+  "eq": "Sec. 3.3",
+  "value": 2.6645352591003757e-15,
+  "tol": 1e-09,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "ERA5 events: 20 heatwave events decoded, checksums verified",
+  "eq": "Sec. 2.2",
+  "value": 0.0,
+  "tol": 0.5,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "ERA5 interpolation: T at full hours equals hourly data",
+  "eq": "Sec. 2.2",
+  "value": 0.0,
+  "tol": 1e-09,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "ERA5 interpolation: daily irradiation preserved (relative error)",
+  "eq": "Sec. 2.2",
+  "value": 0.0,
+  "tol": 0.02,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "Realisation 1, DMPC, Case A cost reproduces 1420.37 INR",
+  "eq": "repro",
+  "value": 0.0,
+  "tol": 1e-06,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "... and equals the stored result used for the tables",
+  "eq": "repro",
+  "value": 0.0,
+  "tol": 1e-09,
+  "ok": true,
+  "note": ""
+ }
+]

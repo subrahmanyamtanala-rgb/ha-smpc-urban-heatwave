@@ -1,0 +1,49 @@
+% Framework schematic (TikZ). Included from main.tex.
+% Absolute 8.5 pt text; natural width about 16 cm so that it is printed at (close to) 1:1 at the text width.
+\begin{tikzpicture}[
+  font=\fontsize{8.5}{10}\selectfont,
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=8mm, inner sep=2.5pt, fill=#1},
+  box/.default=white,
+  lab/.style={font=\fontsize{8.5}{10}\selectfont, fill=white, inner sep=1pt},
+  kfc/.style={-{Stealth[length=2mm]}, thick, blue!70!black},            % forecast / model data
+  kms/.style={-{Stealth[length=2mm]}, thick, dashed, black!70},         % measurement
+  kes/.style={-{Stealth[length=2mm]}, thick, dotted, green!50!black},   % estimate
+  kcm/.style={-{Stealth[length=2mm]}, very thick, red!75!black},        % control command
+  kpw/.style={{Stealth[length=2mm]}-{Stealth[length=2mm]}, thick, orange!80!black}, % power flow
+  node distance=4mm and 6mm]
+% --- multiscale chain (left column): forecast side
+\node[box=blue!8, text width=3.3cm] (reg) {\textbf{Regional forecast}\\ air temperature $T_r$,\\ irradiance $G$};
+\node[box=orange!12, text width=3.3cm, below=of reg] (urb) {\textbf{Urban canopy model}\\ $T_u = T_r + \Delta T_{\mathrm{UHI}}$};
+\node[box=red!10, text width=3.3cm, below=of urb] (loc) {\textbf{Local microclimate}\\ condenser inlet $T_c$,\\ sol-air $T_{sa}$ $\Rightarrow$ COP, $\bar Q_c$, $P_{pv}$};
+\node[box=gray!12, text width=3.3cm, below=of loc] (ind) {\textbf{Prediction model}\\ 2R2C envelope,\\ battery, EV};
+\draw[kfc] (reg) -- (urb); \draw[kfc] (urb) -- (loc); \draw[kfc] (loc) -- (ind);
+% --- controller (centre)
+\node[box=green!10, text width=4.4cm, right=11mm of urb, yshift=-6mm] (smpc) {\textbf{HA-SMPC}\\ 24\,h horizon, 30\,min step\\[1pt]
+  scenarios: weather, UHI, PV, load,\\ EV behaviour, outage risk\\[1pt]
+  expected cost $+\,\lambda\,\mathrm{CVaR}_\alpha$\\ shared first-interval set-points};
+\node[box=yellow!15, text width=4.4cm, above=of smpc] (scen) {\textbf{Scenario generator}\\ forecast errors, outage risk};
+\node[box=white, text width=4.4cm, below=of smpc] (kf) {\textbf{Kalman filter}\\ envelope temperature $\hat T_w$};
+\draw[kfc] (reg.east) -| ([xshift=-5mm]scen.west) -- (scen.west);
+\draw[kfc] (scen) -- (smpc);
+\draw[kes] (kf) -- (smpc);
+\draw[kfc] (ind.east) -- ++(5mm,0) |- ([yshift=-4mm]smpc.west);
+% --- plant (right)
+\node[box=gray!6, text width=3.7cm, right=34mm of smpc] (disp) {\textbf{Real-time dispatch}\\ grid-connected: grid balances\\ islanded: storage, AC, load};
+\node[box=white, text width=3.7cm, above=of disp] (assets) {\textbf{Residence (true plant)}\\ 2 split ACs, PV 6\,kWp,\\ battery 10\,kWh, EV 30\,kWh};
+\node[box=white, text width=3.7cm, below=of disp] (grid) {\textbf{Distribution grid}\\ ToD tariff, heatwave DR,\\ unannounced outages};
+\draw[kcm] (smpc.east) -- node[lab, above, pos=0.3]{$Q_c, P_b, P_{ev}$} (disp.west |- smpc.east);
+\draw[kpw] (disp) -- (assets);
+\draw[kpw] (disp) -- (grid);
+% measurements: E_b, E_ev, a_k, g_k to the controller; T_in to the Kalman filter
+\coordinate (m1) at ([xshift=-26mm]assets.west);
+\coordinate (m2) at ([xshift=-13mm]assets.west);
+\coordinate (e1) at ([yshift=8mm]smpc.east);
+\draw[kms] ([yshift=3mm]assets.west) -- node[lab, above, pos=0.5]{$E_b, E_{ev}, a_k, g_k$} ([yshift=3mm]assets.west -| m1) -- (m1 |- e1) -- (e1);
+\draw[kms] ([yshift=-3mm]assets.west) -- ([yshift=-3mm]assets.west -| m2) -- (m2 |- kf.east) -- node[lab, below, pos=0.5]{$T_{in}$} (kf.east);
+% --- legend, chained so that entries cannot overlap
+\node[below=6mm of ind.south west, anchor=north west, inner sep=0] (l1) {\tikz\draw[kfc](0,0)--(0.7,0);\;forecast / model data};
+\node[right=5mm of l1, inner sep=0] (l2) {\tikz\draw[kms](0,0)--(0.7,0);\;measurement};
+\node[right=5mm of l2, inner sep=0] (l3) {\tikz\draw[kes](0,0)--(0.7,0);\;estimate};
+\node[right=5mm of l3, inner sep=0] (l4) {\tikz\draw[kcm](0,0)--(0.7,0);\;control command};
+\node[right=5mm of l4, inner sep=0] (l5) {\tikz\draw[kpw](0,0)--(0.7,0);\;power flow};
+\end{tikzpicture}

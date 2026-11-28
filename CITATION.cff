@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "HA-SMPC: code and data for 'When does a stochastic outage reserve pay off? Scenario-based model predictive control of residential cooling with battery and vehicle-to-building support during urban heatwaves'"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Tanala
+    given-names: Subrahmanyam
+    affiliation: "Anil Neerukonda Institute of Technology and Sciences (ANITS), Visakhapatnam, India"
+    orcid: "https://orcid.org/0009-0003-7760-0522"
+# doi: 10.5281/zenodo.XXXXXXX   (add after Zenodo reserves the DOI)

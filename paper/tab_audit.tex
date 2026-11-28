@@ -1,0 +1,35 @@
+Eq. (3) & w(02:00) = 1 & 0.0e+00 & pass \\
+Eq. (3) & w = 0 for 12:00-16:00 & 0.0e+00 & pass \\
+Eq. (3) & 0 <= w <= 1 over the day (max violation) & 0.0e+00 & pass \\
+Eq. (2) & Night increment for a 44.5 C daily maximum = 1.39 x 2.5 K & 8.9e-16 & pass \\
+Eq. (3) & Code weight equals (1+cos(pi min(delta/10,1)))/2 at all half-hours & 5.1e-16 & pass \\
+Eq. (9) & COP(35 C) = COP ref & 0.0e+00 & pass \\
+Eq. (9) & COP(48 C) = 3.6(1-0.022*13) & 0.0e+00 & pass \\
+Eq. (9) & Q max(48 C) = 10.5(1-0.011*13) & 0.0e+00 & pass \\
+Eq. (10) & PV power formula & 0.0e+00 & pass \\
+Eq. (8) & ZOH step equals ODE integration of Eqs. (6)-(7) & 3.1e-11 & pass \\
+Sec. 3.2 & First-stage set-points equal across all scenarios & 0.0e+00 & pass \\
+Sec. 3.2 & All scenarios start from the measured/estimated state & 0.0e+00 & pass \\
+Eq. (11) & Battery energy recursion & 8.9e-16 & pass \\
+Eq. (11) & Battery energy within [1.0, 9.5] kWh & 0.0e+00 & pass \\
+Eq. (12) & EV energy recursion incl. trip deduction & 1.8e-15 & pass \\
+Eq. (12) & EV charge/discharge zero when EV is away & 0.0e+00 & pass \\
+Sec. 3.2 & EV requirement with slack satisfied & 0.0e+00 & pass \\
+Eq. (13) & Power balance in every scenario and step & 8.9e-16 & pass \\
+Eq. (13) & Grid exchange zero in scenario outage steps & 0.0e+00 & pass \\
+Eq. (9) & Cooling within temperature-dependent capacity & 0.0e+00 & pass \\
+Eq. (8) & Envelope dynamics in every scenario & 7.1e-15 & pass \\
+Eq. (16) & CVaR (Rockafellar-Uryasev) equals mean of worst (1-alpha) fraction & 0.0e+00 & pass \\
+Eq. (16) & CVaR identity at a stressed state (non-zero risk in all scenarios) & 0.0e+00 & pass \\
+Sec. 3.2 & First-stage set-points equal across scenarios (stressed state) & 0.0e+00 & pass \\
+Eq. (13) & Closed-loop power balance (all stored trajectories) & 4.4e-16 & pass \\
+Eq. (11) & Closed-loop battery energy within bounds & 0.0e+00 & pass \\
+Eq. (11) & Closed-loop battery energy update & 8.9e-16 & pass \\
+Eq. (12) & Closed-loop EV power zero when away & 0.0e+00 & pass \\
+Sec. 2.4 & V2B never discharges the EV below the mobility reserve & 0.0e+00 & pass \\
+Sec. 3.3 & Islanded dispatch: balance and limits, 20000 random states x 2 orders & 2.7e-15 & pass \\
+Sec. 2.2 & ERA5 events: 20 heatwave events decoded, checksums verified & 0.0e+00 & pass \\
+Sec. 2.2 & ERA5 interpolation: T at full hours equals hourly data & 0.0e+00 & pass \\
+Sec. 2.2 & ERA5 interpolation: daily irradiation preserved (relative error) & 0.0e+00 & pass \\
+repro & Realisation 1, DMPC, Case A cost reproduces 1420.37 INR & 0.0e+00 & pass \\
+repro & ... and equals the stored result used for the tables & 0.0e+00 & pass \\

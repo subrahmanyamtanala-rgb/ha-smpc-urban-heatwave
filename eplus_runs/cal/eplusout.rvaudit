@@ -1,0 +1,13 @@
+ ReadVarsESO
+ processing:/home/claude/hw_smpc/eplus_runs/cal/in.rvi
+ input file:/home/claude/hw_smpc/eplus_runs/cal/eplusout.eso
+ output file:/home/claude/hw_smpc/eplus_runs/cal/eplusout.csv
+ getting all vars from:/home/claude/hw_smpc/eplus_runs/cal/eplusout.eso
+  number variables requested for output=          12
+ ReadVars Run Time=00hr 00min  0.02sec
+ ReadVarsESO program completed successfully.
+ ReadVarsESO
+ processing:/home/claude/hw_smpc/eplus_runs/cal/in.mvi
+ Requested ESO file=/home/claude/hw_smpc/eplus_runs/cal/eplusout.mtr
+ does not exist.  ReadVarsESO program terminated.
+ ReadVarsESO program terminated.

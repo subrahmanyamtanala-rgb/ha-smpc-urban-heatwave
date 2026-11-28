@@ -1,0 +1,95 @@
+Shadowing Combinations
+..Solar Distribution=FullInteriorAndExterior
+..In the following, only the first 10 reference surfaces will be shown.
+..But all surfaces are used in the calculations.
+==================================
+Surface=EAST is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=8
+...Surface=NORTH
+...Surface=SOUTH
+...Surface=WEST
+...Surface=FLOOR
+...Surface=ROOF
+...Surface=NORTHWIN
+...Surface=SOUTHWIN
+...Surface=WESTWIN
+Number of receiving sub surfaces=1
+....Surface=EASTWIN
+==================================
+Surface=EASTWIN is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=NORTH is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=8
+...Surface=EAST
+...Surface=SOUTH
+...Surface=WEST
+...Surface=FLOOR
+...Surface=ROOF
+...Surface=EASTWIN
+...Surface=SOUTHWIN
+...Surface=WESTWIN
+Number of receiving sub surfaces=1
+....Surface=NORTHWIN
+==================================
+Surface=NORTHWIN is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=SOUTH is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=8
+...Surface=EAST
+...Surface=NORTH
+...Surface=WEST
+...Surface=FLOOR
+...Surface=ROOF
+...Surface=EASTWIN
+...Surface=NORTHWIN
+...Surface=WESTWIN
+Number of receiving sub surfaces=1
+....Surface=SOUTHWIN
+==================================
+Surface=SOUTHWIN is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=WEST is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=8
+...Surface=EAST
+...Surface=NORTH
+...Surface=SOUTH
+...Surface=FLOOR
+...Surface=ROOF
+...Surface=EASTWIN
+...Surface=NORTHWIN
+...Surface=SOUTHWIN
+Number of receiving sub surfaces=1
+....Surface=WESTWIN
+==================================
+Surface=WESTWIN is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=FLOOR is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=ROOF is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=FURNITURE is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0

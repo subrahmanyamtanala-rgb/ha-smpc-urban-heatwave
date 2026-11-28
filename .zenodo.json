@@ -1,0 +1,25 @@
+{
+  "title": "HA-SMPC: code and data for 'When does a stochastic outage reserve pay off? Scenario-based model predictive control of residential cooling with battery and vehicle-to-building support during urban heatwaves'",
+  "upload_type": "software",
+  "description": "Code, data and raw results for the manuscript \"When does a stochastic outage reserve pay off? Scenario-based model predictive control of residential cooling with battery and vehicle-to-building support during urban heatwaves\" (submitted to Energy and Buildings). Contains the heatwave-aware scenario MPC (HA-SMPC) and benchmark controllers, the 2R2C, 12-state and EnergyPlus plant models, hourly ERA5/ERA5-Land weather for the twenty Visakhapatnam pre-monsoon heatwave events 2005-2024, the metrics of every closed-loop run, and the scripts that reproduce all figures and tables. See README.md.",
+  "creators": [
+    {
+      "name": "Tanala, Subrahmanyam",
+      "affiliation": "Anil Neerukonda Institute of Technology and Sciences (ANITS), Visakhapatnam, India",
+      "orcid": "0009-0003-7760-0522"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "keywords": [
+    "model predictive control",
+    "heatwave",
+    "urban heat island",
+    "vehicle-to-building",
+    "thermal resilience",
+    "EnergyPlus",
+    "ERA5"
+  ],
+  "notes": "Data in results/ and data/ under CC BY 4.0. Weather contains modified Copernicus Climate Change Service information (ERA5, ERA5-Land)."
+}
