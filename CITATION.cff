@@ -8,4 +8,5 @@ authors:
     given-names: Subrahmanyam
     affiliation: "Anil Neerukonda Institute of Technology and Sciences (ANITS), Visakhapatnam, India"
     orcid: "https://orcid.org/0009-0003-7760-0522"
-# doi: 10.5281/zenodo.XXXXXXX   (add after Zenodo reserves the DOI)
+doi: 10.5281/zenodo.24624783
+repository-code: "https://github.com/subrahmanyamtanala-rgb/ha-smpc-urban-heatwave"

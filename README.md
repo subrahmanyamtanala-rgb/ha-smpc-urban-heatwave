@@ -1,5 +1,7 @@
 # HA-SMPC: heatwave-aware scenario MPC for an urban residence with PV, battery and V2B
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24624783.svg)](https://doi.org/10.5281/zenodo.24624783)
+
 Code and data accompanying the manuscript *"When does a stochastic outage reserve pay off? Scenario-based model predictive control of residential cooling with battery and vehicle-to-building support during urban heatwaves"* (submitted to *Energy and Buildings*).
 
 ## Contents
@@ -84,3 +86,7 @@ retrieved through the Open-Meteo archive API. Neither the European Commission no
 ## Manuscript
 
 The scripts write figures to `paper/figures/` and LaTeX table bodies to `paper/tab_*.tex`. The manuscript source itself is not part of this repository.
+
+## Citation
+
+Please cite the archived release: S. Tanala, HA-SMPC: code and data, version 1.0.0, Zenodo, 2026. https://doi.org/10.5281/zenodo.24624783
